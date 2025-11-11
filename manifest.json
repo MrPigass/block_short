@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Masquer les Shorts YouTube",
+  "version": "1.0",
+  "description": "Une extension pour masquer les vidéos Shorts sur YouTube et afficher 7 vidéos par ligne.",
+  "host_permissions": ["https://www.youtube.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
